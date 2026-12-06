@@ -19,7 +19,6 @@ Personal academic website for MS/PhD and Erasmus Mundus funding applications. A 
 - **Conference photos**: drop images at `assets/photos/iybc-2026.jpg`, `icles-2025.jpg`, `icls-2025.jpg`, `ruec-2025.jpg`, then replace each placeholder `<div class="ph">…</div>` in `index.html` with `<img src="assets/photos/….jpg" alt="Nazia presenting her poster at …">`.
 - **Artwork**: drop scans at `assets/art/01.jpg` … `03.jpg` and swap the placeholders the same way.
 - **Bookshelf**: the "Beyond the lab" section has a placeholder note — add her favorite titles when she picks them.
-- **CV**: replace `assets/Nazia-Zarin-CV.pdf` whenever the CV is updated.
 
 ## Updating content
 
@@ -36,5 +35,5 @@ Everything is in `index.html`:
 
 ```
 index.html              — the whole site (HTML + CSS, no JS needed)
-assets/Nazia-Zarin-CV.pdf — downloadable Europass CV
+assets/                 — photos, posters, certificates, artwork
 ```
